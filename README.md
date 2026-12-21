@@ -66,8 +66,8 @@ JKNFlow provides a centralized platform for participants, officers, and administ
 
 ## Project Status
 
-Personal web development project and independent healthcare queue simulation.
+Personal and academic web development project and independent healthcare queue simulation.
 
 ## Developer
 
-Developed as a personal and academic web development project.
+Developed by Jelviska Azania Putri as a personal academic and web development project.
