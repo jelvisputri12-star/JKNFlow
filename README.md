@@ -1,5 +1,7 @@
 # JKNFlow
 
+**English** | [Bahasa Indonesia](README.id.md)
+
 JKNFlow — Smart Healthcare Queue Management System | A web-based healthcare queue management application for participant registration, live queue monitoring, service operations, waiting time estimates, digital receipts, reports, and activity auditing.
 
 # JKNFlow — Smart Healthcare Queue Management System
