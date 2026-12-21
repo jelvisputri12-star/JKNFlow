@@ -66,8 +66,8 @@ Peserta dapat mendaftar layanan dan memantau status antrean serta estimasi waktu
 
 ## Status Proyek
 
-Proyek pengembangan web pribadi dan simulasi antrean layanan kesehatan independen.
+Proyek pengembangan web pribadi serta akademik dan simulasi antrean layanan kesehatan independen.
 
 ## Pengembang
 
-Dikembangkan sebagai proyek pengembangan web pribadi dan akademik.
+Dikembangkan oleh Jelviska Azania Putri sebagai proyek pengembangan web pribadi dan akademik.
