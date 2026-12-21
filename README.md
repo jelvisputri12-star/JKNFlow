@@ -1,16 +1,51 @@
+# JKNFlow
+
+JKNFlow — Smart Healthcare Queue Management System | A web-based healthcare queue management application for participant registration, live queue monitoring, service operations, waiting time estimates, digital receipts, reports, and activity auditing.
+
 # JKNFlow — Smart Healthcare Queue Management System
 
-JKNFlow is a web application for managing healthcare service queues. It brings participant registration, officer workflows, live queue displays, and administrative reporting into one system.
+JKNFlow is a web-based healthcare queue management system designed to streamline service registration, queue handling, and administrative monitoring through an integrated digital platform.
 
-## Features
+## Overview
 
-- **Participants** — Register for services, track queue status and estimated waiting time, receive call notifications, and download queue receipts.
-- **Officers** — Call queues, start and complete services, and review service history.
-- **Administrators** — Manage users and services, monitor queues, view analytics, export reports, and review activity logs.
-- **Queue display** — Show current calls and upcoming queue numbers on a dedicated screen.
-- **Service settings** — Configure registration hours and daily queue limits.
+JKNFlow provides a centralized platform for participants, officers, and administrators. Participants can register for services and follow their queue status, officers can manage calls and service progress, and administrators can monitor operations and review reports. A dedicated display shows current calls and upcoming queue numbers.
 
-Queue views and administrative summaries refresh automatically while their pages are open.
+## Key Features
+
+### Participant Management
+
+- Online service queue registration
+- Live queue status monitoring
+- Estimated waiting times and queue position
+- Queue call notifications
+- Downloadable digital receipts
+
+### Officer Operations
+
+- Call waiting queues
+- Start and complete services
+- Review service history
+
+### Administration
+
+- Manage users and services
+- Configure registration hours and daily queue limits
+- Monitor queue status in real time
+- Display current calls and upcoming queues
+
+### Reports and Monitoring
+
+- Queue trend analytics
+- Service distribution and status summaries
+- Queue reports and exports
+- Activity audit logs
+
+## Project Objectives
+
+- Digitize healthcare queue registration and service workflows.
+- Help participants monitor their queue and estimated waiting time.
+- Support officers in managing queue calls and service progress.
+- Provide administrators with operational reports and activity records.
 
 ## Technology Stack
 
@@ -21,25 +56,16 @@ Queue views and administrative summaries refresh automatically while their pages
 
 ## Local Setup
 
-1. Install XAMPP or another PHP and MySQL environment.
-2. Place the project in your web server directory, such as C:/xampp/htdocs/JKNFlow.
-3. Start Apache and MySQL.
-4. Create an empty database named jknflow_db and import database/schema.sql using phpMyAdmin.
-5. Set the database connection values in config/database.php to match your local environment.
-6. Open http://localhost/JKNFlow/ in your browser.
-
-The initial schema includes the application tables and the admin, officer, and participant roles. It contains no participant accounts or queue records. The migrations are already included in the initial schema.
-
-## Project Structure
-
-- admin/ — Administration and reporting pages
-- assets/ — Styles, scripts, and images
-- config/ — Database configuration
-- database/ — Initial schema and migrations
-- includes/ — Shared helpers and layout
-- officer/ — Officer dashboard and history
-- participant/ — Participant dashboard and receipts
+1. Place the project in your web server directory, such as C:/xampp/htdocs/JKNFlow.
+2. Start Apache and MySQL in XAMPP.
+3. Create a database named jknflow_db and import database/schema.sql.
+4. Configure the database connection in config/database.php.
+5. Open http://localhost/JKNFlow/ in your browser.
 
 ## Project Status
 
-JKNFlow is an independent healthcare queue management simulation developed for learning and portfolio purposes.
+Personal web development project and independent healthcare queue simulation.
+
+## Developer
+
+Developed as a personal and academic web development project.
